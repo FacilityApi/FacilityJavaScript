@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "facilityconformance": {
-      "version": "2.39.1",
+      "version": "2.40.0",
       "commands": [
         "FacilityConformance"
       ],
